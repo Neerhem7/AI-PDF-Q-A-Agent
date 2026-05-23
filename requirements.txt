@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+openai
+chromadb
+pypdf
+python-multipart
+tiktoken
+numpy
+python-dotenv
+streamlit
+requests
+pydantic
